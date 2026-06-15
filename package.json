@@ -1,0 +1,59 @@
+{
+  "name": "ooxml-encryption",
+  "version": "1.0.0",
+  "description": "Dependency-free TypeScript library to decrypt and encrypt password-protected OOXML workbooks (.xlsx, .xlsm).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "API.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "acceptance": "pnpm build && node scripts/acceptance.mjs",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "ooxml",
+    "xlsx",
+    "xlsm",
+    "excel",
+    "spreadsheet",
+    "encryption",
+    "decryption",
+    "decrypt",
+    "password",
+    "agile-encryption",
+    "office",
+    "webcrypto"
+  ],
+  "author": "Boram Uyar <boram@uyar.design>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boramuyar/ooxml-encryption.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boramuyar/ooxml-encryption/issues"
+  },
+  "homepage": "https://github.com/boramuyar/ooxml-encryption#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
